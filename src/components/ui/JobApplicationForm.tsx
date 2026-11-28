@@ -170,7 +170,7 @@ export default function JobApplicationForm({ positions, successMessage, phone, i
 
       <fieldset className="field">
         <legend className="field__label">When can you work?</legend>
-        <span className="field__hint">We're open Monday to Saturday, 6 am to 11 pm. Pick any that fit.</span>
+        <span className="field__hint">We're open Monday to Saturday, 6:30 am to 11 pm. Pick any that fit.</span>
         <div className="choice-group">
           {availabilityOptions.map((o) => (
             <label key={o.value} className="choice">

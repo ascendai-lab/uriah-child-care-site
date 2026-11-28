@@ -1,7 +1,7 @@
 /**
  * Seed content: the News section (the old WordPress blog, carried over).
  * Old root URLs 301 to /news/{slug}/ in netlify.toml.
- * Edits from the originals: hours now match the GBP (6 am to 11 pm), the outdated "three shifts" and
+ * Edits from the originals: hours now match the GBP (6:30 am to 11 pm), the outdated "three shifts" and
  * 6:30 am wording is gone, broken advice was cut from the parenting posts, and each post links to the
  * matching program page. Facts were not added.
  */
@@ -26,7 +26,7 @@ export const posts = [
 
 ## Important dates
 
-Our center is **closed Thursday, November 26, Friday, November 27 and Saturday, November 28** for Thanksgiving. We reopen on Monday, November 30 at 6 am. If you work over the holiday, please plan care for those days early.
+Our center is **closed Thursday, November 26, Friday, November 27 and Saturday, November 28** for Thanksgiving. We reopen on Monday, November 30 at 6:30 am. If you work over the holiday, please plan care for those days early.
 
 ## What the children are learning
 
@@ -78,7 +78,7 @@ To file a program discrimination complaint, complete Form AD-3027 or contact USD
     categories: ['Announcements'],
     excerpt: 'We moved and expanded to a new home at 30 W Chestnut Ave in Vineland, open Monday to Saturday with open enrollment.',
     image: IMG.springFlag(),
-    seo: seo('A new chapter: our new Vineland center | Uriah Child Care', 'Uriah Child Care moved and expanded to 30 W Chestnut Ave, Vineland, NJ 08360. Open Monday to Saturday, 6 am to 11 pm. Open enrollment for ages 2.5 and up.'),
+    seo: seo('A new chapter: our new Vineland center | Uriah Child Care', 'Uriah Child Care moved and expanded to 30 W Chestnut Ave, Vineland, NJ 08360. Open Monday to Saturday, 6:30 am to 11 pm. Open enrollment for ages 2.5 and up.'),
     body: md`We have some fantastic news to share with the Vineland community!
 
 At Uriah Child Care, our mission has always been to provide high-quality, nurturing care for your little ones. To better serve the growing needs of families in Vineland and the surrounding areas, we are thrilled to announce our **grand opening and expansion** into a brand-new facility.
@@ -89,7 +89,7 @@ We have officially moved and expanded to our new home at **30 W Chestnut Ave, Vi
 
 Life for today's parents doesn't always fit a 9-to-5 schedule. Parents work early mornings, evenings and weekends to provide for their families, and finding reliable child care shouldn't add to that stress.
 
-That is why we are open **Monday to Saturday, 6 am to 11 pm**. Whether you work early, late or on Saturday, your child has a safe, engaging place to be. See [child care for every shift](/child-care-vineland-nj/).
+That is why we are open **Monday to Saturday, 6:30 am to 11 pm**. Whether you work early, late or on Saturday, your child has a safe, engaging place to be. See [child care for every shift](/child-care-vineland-nj/).
 
 ## Subsidy news for 2026
 

@@ -37,7 +37,7 @@ export const businessInfo = defineType({
       name: 'hoursSummary',
       title: 'Hours in words',
       type: 'string',
-      description: 'Exactly as on the GBP, e.g. "Monday to Saturday, 6 am to 11 pm".',
+      description: 'Exactly as on the GBP, e.g. "Monday to Saturday, 6:30 am to 11 pm".',
     }),
     defineField({
       name: 'hours',

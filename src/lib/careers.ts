@@ -2,7 +2,7 @@ import { z } from 'zod'
 
 /** Options for the job application form, and the Zod schema that checks it before it is sent to Netlify Forms. */
 export const availabilityOptions = [
-  { value: 'early-morning', label: 'Early mornings (from 6 am)' },
+  { value: 'early-morning', label: 'Early mornings (from 6:30 am)' },
   { value: 'daytime', label: 'Daytime' },
   { value: 'evenings', label: 'Evenings' },
   { value: 'late-evenings', label: 'Late evenings (until 11 pm)' },

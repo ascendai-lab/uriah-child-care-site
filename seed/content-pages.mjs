@@ -20,7 +20,7 @@ export const homePage = {
       heading: 'Childcare center in Vineland, NJ',
       accentWord: 'Vineland, NJ',
       subheading:
-        'Uriah Child Care is a licensed child care center at 30 W Chestnut Ave, open Monday to Saturday, 6 am to 11 pm. Toddler care, kindergarten readiness, and before and after school care, from early morning to 11 pm for working parents.',
+        'Uriah Child Care is a licensed child care center at 30 W Chestnut Ave, open Monday to Saturday, 6:30 am to 11 pm. Toddler care, kindergarten readiness, and before and after school care, from early morning to 11 pm for working parents.',
       image: IMG.exterior(),
       showRating: false,
       showPhone: true,
@@ -46,7 +46,7 @@ export const homePage = {
     }),
     block('imageText', {
       heading: 'After school program in Vineland',
-      body: md`Before school from 6 am and after school until 11 pm, school-age kids get a snack, [homework time](/homework-help-vineland-nj/) with help on reading, and time to play with friends in a safe, licensed center.`,
+      body: md`Before school from 6:30 am and after school until 11 pm, school-age kids get a snack, [homework time](/homework-help-vineland-nj/) with help on reading, and time to play with friends in a safe, licensed center.`,
       image: IMG.tables(),
       imagePosition: 'left',
       imageShape: 'arch',
@@ -57,7 +57,7 @@ export const homePage = {
     }),
     block('imageText', {
       heading: 'Child care for every shift in Vineland',
-      body: md`Nurses, warehouse and plant workers, retail and restaurant staff: we are open when you work. [Early morning care](/first-shift-child-care-vineland-nj/) from 6 am, [evening care](/evening-child-care-vineland-nj/) with dinner, [late evening care until 11 pm](/late-evening-child-care-vineland-nj/), and [Saturday daycare](/saturday-daycare-vineland-nj/).`,
+      body: md`Nurses, warehouse and plant workers, retail and restaurant staff: we are open when you work. [Early morning care](/first-shift-child-care-vineland-nj/) from 6:30 am, [evening care](/evening-child-care-vineland-nj/) with dinner, [late evening care until 11 pm](/late-evening-child-care-vineland-nj/), and [Saturday daycare](/saturday-daycare-vineland-nj/).`,
       image: IMG.dusk(),
       imagePosition: 'right',
       imageShape: 'circle',
@@ -171,7 +171,7 @@ What families mention most is how she treats their children. In another parent's
       block('textBlock', {
         heading: 'From Millville to Vineland',
         width: 'narrow',
-        body: md`Ms. Paulette cared for children in Millville for many years before opening Uriah Child Care at 30 W Chestnut Ave in Vineland. The new center gave her room to welcome more families and to stay open Monday to Saturday, from 6 am to 11 pm, for parents who work every kind of shift.
+        body: md`Ms. Paulette cared for children in Millville for many years before opening Uriah Child Care at 30 W Chestnut Ave in Vineland. The new center gave her room to welcome more families and to stay open Monday to Saturday, from 6:30 am to 11 pm, for parents who work every kind of shift.
 
 The center is licensed by the New Jersey Department of Children and Families, license ID CCC128557. See [safety and licensing](/safe-licensed-daycare-vineland-nj/) or [take a look around our center](/our-center/).`,
         background: 'default',
@@ -281,7 +281,7 @@ The center is licensed by the New Jersey Department of Children and Families, li
         background: 'white',
       }),
     ],
-    seo: seo('FAQ | Uriah Child Care in Vineland, NJ', 'Answers about hours, ages, cost, CCAP, meals, safety and enrolling at Uriah Child Care in Vineland, NJ. Open Monday to Saturday, 6 am to 11 pm.'),
+    seo: seo('FAQ | Uriah Child Care in Vineland, NJ', 'Answers about hours, ages, cost, CCAP, meals, safety and enrolling at Uriah Child Care in Vineland, NJ. Open Monday to Saturday, 6:30 am to 11 pm.'),
   }),
 
   page('tuition', {
