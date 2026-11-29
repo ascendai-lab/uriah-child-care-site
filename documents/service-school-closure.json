@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:02:52Z",
   "_id": "service-school-closure",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-school-closure",
-      "rev": "Weiss0T6IziVTCaiuOyMwM"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sky",
   "ageRange": "School-age children up to 13",
   "body": [
@@ -115,7 +115,7 @@
           "_key": "k000s8",
           "_type": "span",
           "marks": [],
-          "text": "Doors open at 6 am. Breakfast is from 7:30 to 9 am, lunch is at 12 noon and snack is at 3 pm, all through the USDA food program (CACFP). Children who stay late have dinner at 6 pm. Between meals there's reading and homework time, art, building, games and time with friends. Children can stay until 11 pm if you work a late shift."
+          "text": "Doors open at 6:30 am. Breakfast is from 7:30 to 9 am, lunch is at 12 noon and snack is at 3 pm, all through the USDA food program (CACFP). Children who stay late have dinner at 6 pm. Between meals there's reading and homework time, art, building, games and time with friends. Children can stay until 11 pm if you work a late shift."
         }
       ],
       "markDefs": [],
@@ -292,7 +292,7 @@
     {
       "_key": "k0004l",
       "_type": "dayStep",
-      "activity": "From 6 am. Check in with Procare.",
+      "activity": "From 6:30 am. Check in with Procare.",
       "label": "Arrival"
     },
     {
@@ -340,7 +340,7 @@
     "School holidays and breaks",
     "Teacher in-service days",
     "Snow days",
-    "Full days, 6 am to 11 pm",
+    "Full days, 6:30 am to 11 pm",
     "Meals and snacks (CACFP)",
     "Ages up to 13"
   ],
@@ -354,7 +354,7 @@
   },
   "intro": "School closed but you still have to work? Full-day care on holidays, breaks, teacher days and snow days for kids up to 13.",
   "keyword": "school closure child care vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 4,
   "related": [
@@ -382,7 +382,7 @@
   "schedule": "Full days on school holidays, breaks and snow days",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Full-day child care in Vineland, NJ on school holidays, breaks and snow days for kids up to 13. Open Monday to Saturday, 6 am to 11 pm. CCAP accepted.",
+    "metaDescription": "Full-day child care in Vineland, NJ on school holidays, breaks and snow days for kids up to 13. Open Monday to Saturday, 6:30 am to 11 pm. CCAP accepted.",
     "metaTitle": "School Closure Day Care in Vineland, NJ"
   },
   "shortTitle": "School closure days",

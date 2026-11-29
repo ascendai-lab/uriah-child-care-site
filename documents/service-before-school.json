@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:00:34Z",
   "_id": "service-before-school",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-before-school",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sunshine",
   "ageRange": "School-age children up to 13",
   "body": [
@@ -35,7 +35,7 @@
           "_key": "k000pf",
           "_type": "span",
           "marks": [],
-          "text": "If your shift starts before the school day, bring your child to us from 6 am. They can finish a little reading or homework, have breakfast if they are still here at 7:30, and relax with friends until it's time for school."
+          "text": "If your shift starts before the school day, bring your child to us from 6:30 am. They can finish a little reading or homework, have breakfast if they are still here at 7:30, and relax with friends until it's time for school."
         }
       ],
       "markDefs": [],
@@ -63,7 +63,7 @@
           "_key": "k000pj",
           "_type": "span",
           "marks": [],
-          "text": "Doors open at 6 am. Parents check in with Procare, and children wash their hands and settle in with books, puzzles or quiet play. Breakfast is served from 7:30 to 9 am through the USDA food program (CACFP). A typical breakfast is whole-grain cereal or a muffin with fruit, like peaches or cantaloupe, and milk."
+          "text": "Doors open at 6:30 am. Parents check in with Procare, and children wash their hands and settle in with books, puzzles or quiet play. Breakfast is served from 7:30 to 9 am through the USDA food program (CACFP). A typical breakfast is whole-grain cereal or a muffin with fruit, like peaches or cantaloupe, and milk."
         }
       ],
       "markDefs": [],
@@ -229,7 +229,7 @@
     {
       "_key": "k0003s",
       "_type": "dayStep",
-      "activity": "From 6 am, check in with Procare. Children wash hands and settle in.",
+      "activity": "From 6:30 am, check in with Procare. Children wash hands and settle in.",
       "label": "Arrival"
     },
     {
@@ -251,12 +251,12 @@
       "label": "Off to school"
     }
   ],
-  "excerpt": "Drop off from 6 am. Breakfast and a calm start to the day before school.",
+  "excerpt": "Drop off from 6:30 am. Breakfast and a calm start to the day before school.",
   "faqs": [
     {
       "_key": "k0003s",
       "_type": "faqItem",
-      "answer": "We open at 6 am, Monday to Saturday.",
+      "answer": "We open at 6:30 am, Monday to Saturday.",
       "question": "What time can I drop off before school?"
     },
     {
@@ -268,7 +268,7 @@
   ],
   "gbpName": "Before school care",
   "highlights": [
-    "Drop-off from 6 am",
+    "Drop-off from 6:30 am",
     "Breakfast through the USDA food program (CACFP)",
     "Quiet time and reading",
     "Ages up to 13"
@@ -281,9 +281,9 @@
       "_type": "reference"
     }
   },
-  "intro": "We open at 6 am, so school-age kids have a safe, warm place to start the day. Breakfast is served from 7:30 am.",
+  "intro": "We open at 6:30 am, so school-age kids have a safe, warm place to start the day. Breakfast is served from 7:30 am.",
   "keyword": "before school care vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 1,
   "related": [
@@ -308,10 +308,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "From 6 am, Monday to Saturday",
+  "schedule": "From 6:30 am, Monday to Saturday",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Before school care in Vineland, NJ from 6 am, with breakfast and a calm start to the day. School-age kids up to 13. CCAP accepted.",
+    "metaDescription": "Before school care in Vineland, NJ from 6:30 am, with breakfast and a calm start to the day. School-age kids up to 13. CCAP accepted.",
     "metaTitle": "Before School Care in Vineland, NJ"
   },
   "shortTitle": "Before school care",

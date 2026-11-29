@@ -1,0 +1,82 @@
+{
+  "_createdAt": "2026-11-28T22:51:12Z",
+  "_id": "image-e57781e4ef842f3118162491628ecbbffba3e526-1043x1304-webp",
+  "_rev": "75n2AlVDnCyyNY5JyiW50u",
+  "_type": "sanity.imageAsset",
+  "_updatedAt": "2026-11-28T22:51:12Z",
+  "assetId": "e57781e4ef842f3118162491628ecbbffba3e526",
+  "extension": "webp",
+  "metadata": {
+    "_type": "sanity.imageMetadata",
+    "blurHash": "dbEfA|V?tmjs~qoJkWofozofRiofNGWBaKaeW=ayoJkB",
+    "dimensions": {
+      "_type": "sanity.imageDimensions",
+      "aspectRatio": 0.7998466257668712,
+      "height": 1304,
+      "width": 1043
+    },
+    "hasAlpha": false,
+    "isOpaque": true,
+    "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAYEBQcDCP/EACcQAAIBBAECBQUAAAAAAAAAAAECAAMEBREGMTMHEiEyQRVRYXGB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwQB/8QAGxEAAgMBAQEAAAAAAAAAAAAAAAECERIxAyH/2gAMAwEAAhEDEQA/AGy9dPqld0O0+JGs8sKuUFoBsMpYHWtTMuUeJy3F7VXE25Wk5979dSGvObnG5SjkBZh6BQIyl/UfkQ5bU41weGH5yvpucJVcezdvm8TQv7fYSoOh6g/aEpJLZ5WSsvnbfXctBkKdTGNSf3AekXR3nnen2n/UKX1DwdWPHDudnC4cWZXzBajEHXwdQiHbdv8AsJumHlM//9k=",
+    "palette": {
+      "_type": "sanity.imagePalette",
+      "darkMuted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#583b36",
+        "foreground": "#fff",
+        "population": 6.95,
+        "title": "#fff"
+      },
+      "darkVibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#04141c",
+        "foreground": "#fff",
+        "population": 0,
+        "title": "#fff"
+      },
+      "dominant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#583b36",
+        "foreground": "#fff",
+        "population": 6.95,
+        "title": "#fff"
+      },
+      "lightMuted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#c4949c",
+        "foreground": "#000",
+        "population": 0,
+        "title": "#fff"
+      },
+      "lightVibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#bb8a6c",
+        "foreground": "#fff",
+        "population": 3.88,
+        "title": "#fff"
+      },
+      "muted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#ac5c5c",
+        "foreground": "#fff",
+        "population": 0,
+        "title": "#fff"
+      },
+      "vibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#af7250",
+        "foreground": "#fff",
+        "population": 0.71,
+        "title": "#fff"
+      }
+    },
+    "thumbHash": "GAgWFgSXh/iIeIh4eHZ3d5iICJmGgGk="
+  },
+  "mimeType": "image/webp",
+  "originalFilename": "tameca-burke-director-uriah-child-care.webp",
+  "path": "images/lhga98wd/production/e57781e4ef842f3118162491628ecbbffba3e526-1043x1304.webp",
+  "sha1hash": "e57781e4ef842f3118162491628ecbbffba3e526",
+  "size": 25452,
+  "uploadId": "665b4fde93b62f94d6d6b811ff515992e26a00c1",
+  "url": "https://cdn.sanity.io/images/lhga98wd/production/e57781e4ef842f3118162491628ecbbffba3e526-1043x1304.webp"
+}

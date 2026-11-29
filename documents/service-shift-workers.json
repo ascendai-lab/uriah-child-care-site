@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:02:52Z",
   "_id": "service-shift-workers",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-shift-workers",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sunshine",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -79,7 +79,7 @@
           "marks": [
             "k000xt"
           ],
-          "text": "drop off from 6 am"
+          "text": "drop off from 6:30 am"
         }
       ],
       "level": 1,
@@ -400,7 +400,7 @@
     "_ref": "category-shift-care",
     "_type": "reference"
   },
-  "excerpt": "Built for nurses, warehouse, plant, retail and restaurant workers: care 6 am to 11 pm, Monday to Saturday.",
+  "excerpt": "Built for nurses, warehouse, plant, retail and restaurant workers: care 6:30 am to 11 pm, Monday to Saturday.",
   "faqs": [
     {
       "_key": "k0005o",
@@ -411,7 +411,7 @@
     {
       "_key": "k0005p",
       "_type": "faqItem",
-      "answer": "We are open Monday to Saturday, 6 am to 11 pm.",
+      "answer": "We are open Monday to Saturday, 6:30 am to 11 pm.",
       "question": "What are your hours?"
     },
     {
@@ -444,7 +444,7 @@
   },
   "intro": "Built for parents who work shifts, from nurses to warehouse and restaurant staff. Open Monday to Saturday, early morning to 11 pm.",
   "keyword": "child care for shift workers vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 6,
   "related": [
@@ -481,10 +481,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Child care for nurses, warehouse and plant workers in Vineland, NJ. Open 6 am to 11 pm, Monday to Saturday. Ages 2.5+. CCAP accepted.",
+    "metaDescription": "Child care for nurses, warehouse and plant workers in Vineland, NJ. Open 6:30 am to 11 pm, Monday to Saturday. Ages 2.5+. CCAP accepted.",
     "metaTitle": "Shift Worker Child Care in Vineland, NJ"
   },
   "shortTitle": "For shift workers",

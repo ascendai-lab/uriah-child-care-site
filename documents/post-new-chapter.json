@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T17:31:13Z",
   "_id": "post-new-chapter",
-  "_rev": "Mj8jZDV099qjkJYi2zIe4c",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "post-new-chapter",
-      "rev": "OXKzsTJ7Efs4i6zOkQS55N"
+      "rev": "Mj8jZDV099qjkJYi2zIe4c"
     }
   },
   "_type": "blogPost",
-  "_updatedAt": "2026-11-05T03:23:06Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "body": [
     {
       "_key": "k00122",
@@ -149,7 +149,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Monday to Saturday, 6 am to 11 pm"
+          "text": "Monday to Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k0012m",
@@ -447,7 +447,7 @@
   "publishedAt": "2025-12-30T12:00:00Z",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Uriah Child Care moved and expanded to 30 W Chestnut Ave, Vineland, NJ 08360. Open Monday to Saturday, 6 am to 11 pm. Open enrollment for ages 2.5 and up.",
+    "metaDescription": "Uriah Child Care moved and expanded to 30 W Chestnut Ave, Vineland, NJ 08360. Open Monday to Saturday, 6:30 am to 11 pm. Open enrollment for ages 2.5 and up.",
     "metaTitle": "A new chapter: our new Vineland center | Uriah Child Care"
   },
   "slug": {

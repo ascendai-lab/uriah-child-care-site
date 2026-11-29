@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:58:28Z",
   "_id": "service-toddler-care",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-toddler-care",
-      "rev": "1tk6J7MImmXVkYKAfaoz4X"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sunshine",
   "ageRange": "From 2½ years",
   "body": [
@@ -277,7 +277,7 @@
     {
       "_key": "k00021",
       "_type": "dayStep",
-      "activity": "From 6 am, parents check in with Procare, and your toddler washes hands and warms up with free play.",
+      "activity": "From 6:30 am, parents check in with Procare, and your toddler washes hands and warms up with free play.",
       "label": "Arrival"
     },
     {
@@ -351,7 +351,7 @@
   },
   "intro": "Care for toddlers from 2½. Your little one builds words, makes friends and learns routines through play, with potty training support.",
   "keyword": "toddler daycare vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 1,
   "related": [
@@ -388,10 +388,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Toddler daycare in Vineland, NJ from 2½ years old. Play-based learning, potty training support, open Monday to Saturday, 6 am to 11 pm. CCAP accepted.",
+    "metaDescription": "Toddler daycare in Vineland, NJ from 2½ years old. Play-based learning, potty training support, open Monday to Saturday, 6:30 am to 11 pm. CCAP accepted.",
     "metaTitle": "Toddler Care in Vineland, NJ | Ages 2.5+ | Uriah Child Care"
   },
   "shortTitle": "Toddler care",

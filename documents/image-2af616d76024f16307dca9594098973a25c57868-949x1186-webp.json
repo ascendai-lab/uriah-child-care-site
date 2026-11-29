@@ -1,0 +1,82 @@
+{
+  "_createdAt": "2026-11-28T22:51:13Z",
+  "_id": "image-2af616d76024f16307dca9594098973a25c57868-949x1186-webp",
+  "_rev": "B52D3CpXq3fB4hYRAjLV1L",
+  "_type": "sanity.imageAsset",
+  "_updatedAt": "2026-11-28T22:51:13Z",
+  "assetId": "2af616d76024f16307dca9594098973a25c57868",
+  "extension": "webp",
+  "metadata": {
+    "_type": "sanity.imageMetadata",
+    "blurHash": "dLK,mhDit,RO1IX7%ikW-=tSITjI~WxGIUbbNubbjcoM",
+    "dimensions": {
+      "_type": "sanity.imageDimensions",
+      "aspectRatio": 0.8001686340640809,
+      "height": 1186,
+      "width": 949
+    },
+    "hasAlpha": false,
+    "isOpaque": true,
+    "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAZABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAABQADBAYH/8QAKRAAAgIBAwMACwAAAAAAAAAAAQIDBAAFBhESITMUIjFCUWFxcnOR8f/EABYBAQEBAAAAAAAAAAAAAAAAAAUDBP/EABwRAAICAwEBAAAAAAAAAAAAAAEDAAIRITETIv/aAAwDAQACEQMRAD8Aa1XdEOh7cSzVCtYkHCD4fPANrb+1CTVYYdUmM0M5A7jjp5zU1Ta9u/t6rFG6GzGhd4x7mGbT2jadkuXWIEBHSE59bv3wt7rG+QeciyE1CvodnqW5ISNQXoh61Mann95YleX0g15IlYIYVADHg5YnkHcMII1A9lTIEnlaUMhYoUYd/wCZ0lq7Xp0SlaONCeyrxnGbU88v5Djmv+ar9+Yl1ASSIuzbRU8iaalAsMQuRFpukclfZlmCl4B9TlkvSw4ZCyq5n//Z",
+    "palette": {
+      "_type": "sanity.imagePalette",
+      "darkMuted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#665035",
+        "foreground": "#fff",
+        "population": 0.25,
+        "title": "#fff"
+      },
+      "darkVibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#6c350e",
+        "foreground": "#fff",
+        "population": 6.47,
+        "title": "#fff"
+      },
+      "dominant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#6c350e",
+        "foreground": "#fff",
+        "population": 6.47,
+        "title": "#fff"
+      },
+      "lightMuted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#c8aca9",
+        "foreground": "#000",
+        "population": 4.07,
+        "title": "#fff"
+      },
+      "lightVibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#f0bc7c",
+        "foreground": "#000",
+        "population": 0,
+        "title": "#fff"
+      },
+      "muted": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#ab8761",
+        "foreground": "#fff",
+        "population": 5.69,
+        "title": "#fff"
+      },
+      "vibrant": {
+        "_type": "sanity.imagePaletteSwatch",
+        "background": "#ea6038",
+        "foreground": "#fff",
+        "population": 2.08,
+        "title": "#fff"
+      }
+    },
+    "thumbHash": "JEkKFgTDVTbIaOhJd4+Eh4eXGWOgEFY="
+  },
+  "mimeType": "image/webp",
+  "originalFilename": "ms-paulette-senior-owner-uriah-child-care.webp",
+  "path": "images/lhga98wd/production/2af616d76024f16307dca9594098973a25c57868-949x1186.webp",
+  "sha1hash": "2af616d76024f16307dca9594098973a25c57868",
+  "size": 66320,
+  "uploadId": "f144805eb42db797efc4791764567d4214be38be",
+  "url": "https://cdn.sanity.io/images/lhga98wd/production/2af616d76024f16307dca9594098973a25c57868-949x1186.webp"
+}

@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:56:12Z",
   "_id": "siteSettings",
-  "_rev": "Mj8jZDV099qjkJYi2zIe4c",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "siteSettings",
-      "rev": "OXKzsTJ7Efs4i6zOkPvZnD"
+      "rev": "Mj8jZDV099qjkJYi2zIe4c"
     }
   },
   "_type": "siteSettings",
-  "_updatedAt": "2026-11-05T03:23:06Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "address": {
     "city": "Vineland",
     "state": "NJ",
@@ -73,10 +73,10 @@
         "Saturday"
       ],
       "open24Hours": false,
-      "opens": "06:00"
+      "opens": "06:30"
     }
   ],
-  "hoursSummary": "Monday to Saturday, 6 am to 11 pm",
+  "hoursSummary": "Monday to Saturday, 6:30 am to 11 pm",
   "legalName": "Johnson and Senior Group LLC",
   "license": {
     "expires": "2026-12-17",

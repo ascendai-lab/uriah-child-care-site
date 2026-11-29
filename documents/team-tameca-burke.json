@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:56:12Z",
   "_id": "team-tameca-burke",
-  "_rev": "Mj8jZDV099qjkJYi2yjUXy",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "team-tameca-burke",
-      "rev": "OXKzsTJ7Efs4i6zOkPoNqf"
+      "rev": "Mj8jZDV099qjkJYi2yjUXy"
     }
   },
   "_type": "teamMember",
-  "_updatedAt": "2026-11-04T19:21:36Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "bio": "Tameca is Ms. Paulette's daughter and runs the center day to day, from enrollment and schedules to keeping families in the loop. She has about five years of experience in child care.",
   "name": "Tameca Burke",
   "order": 2,
@@ -17,8 +17,22 @@
     "_type": "imageWithAlt",
     "alt": "Tameca Burke, director of Uriah Child Care in Vineland, NJ",
     "asset": {
-      "_ref": "image-b8bdb83ef30262a4308a6882a29ecea121868199-1350x1800-webp",
+      "_ref": "image-e57781e4ef842f3118162491628ecbbffba3e526-1043x1304-webp",
       "_type": "reference"
+    },
+    "crop": {
+      "_type": "sanity.imageCrop",
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0
+    },
+    "hotspot": {
+      "_type": "sanity.imageHotspot",
+      "height": 0.45,
+      "width": 0.6,
+      "x": 0.5,
+      "y": 0.33
     }
   },
   "role": "Director"

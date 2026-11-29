@@ -1,9 +1,15 @@
 {
   "_createdAt": "2026-11-07T23:01:57Z",
   "_id": "businessInfo",
-  "_rev": "Weiss0T6IziVTCaiuRjkJi",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
+  "_system": {
+    "base": {
+      "id": "businessInfo",
+      "rev": "Weiss0T6IziVTCaiuRjkJi"
+    }
+  },
   "_type": "businessInfo",
-  "_updatedAt": "2026-11-07T23:02:02Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "address": {
     "city": "Vineland",
     "state": "NJ",
@@ -25,10 +31,10 @@
         "Saturday"
       ],
       "open24Hours": false,
-      "opens": "06:00"
+      "opens": "06:30"
     }
   ],
-  "hoursSummary": "Monday to Saturday, 6 am to 11 pm",
+  "hoursSummary": "Monday to Saturday, 6:30 am to 11 pm",
   "phone": "(856) 455-6701",
   "siteName": "Uriah Child Care"
 }

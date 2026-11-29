@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:04:38Z",
   "_id": "area-bridgeton",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "area-bridgeton",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "serviceArea",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sky",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -71,7 +71,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Monday to Saturday, 6 am to 11 pm"
+          "text": "Monday to Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k0015s",
@@ -422,7 +422,7 @@
   ],
   "highlights": [
     "15 to 20 minutes from Bridgeton",
-    "Open Monday to Saturday, 6 am to 11 pm",
+    "Open Monday to Saturday, 6:30 am to 11 pm",
     "Ages 2.5 and up",
     "NJ childcare subsidy (CCAP) accepted"
   ],
@@ -434,9 +434,9 @@
       "_type": "reference"
     }
   },
-  "intro": "Licensed child care for Bridgeton families, a 15 to 20-minute drive away. Open Monday to Saturday, 6 am to 11 pm, for ages 2.5 and up.",
+  "intro": "Licensed child care for Bridgeton families, a 15 to 20-minute drive away. Open Monday to Saturday, 6:30 am to 11 pm, for ages 2.5 and up.",
   "keyword": "daycare bridgeton nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 2,
   "related": [
@@ -468,10 +468,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Child care for Bridgeton, NJ families at our licensed Vineland center, 15 to 20 minutes away. Open Monday to Saturday, 6 am to 11 pm. Ages 2.5+.",
+    "metaDescription": "Child care for Bridgeton, NJ families at our licensed Vineland center, 15 to 20 minutes away. Open Monday to Saturday, 6:30 am to 11 pm. Ages 2.5+.",
     "metaTitle": "Daycare for Bridgeton, NJ Families | Uriah Child Care"
   },
   "shortTitle": "Bridgeton, NJ",

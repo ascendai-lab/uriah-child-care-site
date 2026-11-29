@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:00:34Z",
   "_id": "service-kindergarten-readiness",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-kindergarten-readiness",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sunshine",
   "ageRange": "Ages 4 to 5",
   "body": [
@@ -305,7 +305,7 @@
           "_key": "k000lm",
           "_type": "span",
           "marks": [],
-          "text": "School skills are built into a full child care day. Your child can arrive at 6 am and stay into the evening, or come on Saturday, so you don't have to piece together care around a short school day."
+          "text": "School skills are built into a full child care day. Your child can arrive at 6:30 am and stay into the evening, or come on Saturday, so you don't have to piece together care around a short school day."
         }
       ],
       "markDefs": [],
@@ -441,7 +441,7 @@
   },
   "intro": "We get 4 and 5-year-olds ready for kindergarten: letters and sounds, counting, writing their name and getting along with classmates.",
   "keyword": "kindergarten readiness vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 2,
   "related": [

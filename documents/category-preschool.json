@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:58:28Z",
   "_id": "category-preschool",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "category-preschool",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "category",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "coral",
   "ageRange": "Ages 2.5 to 5",
   "body": [
@@ -175,7 +175,7 @@
           "_key": "k000c5",
           "_type": "span",
           "marks": [],
-          "text": "We are open Monday to Saturday, 6 am to 11 pm, so children can come before an early shift, stay through a late one, or come on Saturday. "
+          "text": "We are open Monday to Saturday, 6:30 am to 11 pm, so children can come before an early shift, stay through a late one, or come on Saturday. "
         },
         {
           "_key": "k000c7",
@@ -305,7 +305,7 @@
     {
       "_key": "k0000w",
       "_type": "dayStep",
-      "activity": "From 6 am, parents check in with Procare, and children wash hands and settle in with free play.",
+      "activity": "From 6:30 am, parents check in with Procare, and children wash hands and settle in with free play.",
       "label": "Arrival"
     },
     {
@@ -386,7 +386,7 @@
   },
   "intro": "Play-based learning for ages 2½ to 5. Children learn letters, numbers and friendship, and 4 and 5-year-olds get ready for kindergarten.",
   "keyword": "early learning child care vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 1,
   "related": [
@@ -423,7 +423,7 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm. Full-time and part-time.",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm. Full-time and part-time.",
   "seo": {
     "_type": "seoFields",
     "metaDescription": "Toddler care and kindergarten readiness in Vineland, NJ for ages 2.5 to 5. Licensed by NJ DCF, open Monday to Saturday, CCAP accepted. Book a tour.",

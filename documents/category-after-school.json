@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:58:28Z",
   "_id": "category-after-school",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "category-after-school",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "category",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sky",
   "ageRange": "School-age children up to 13",
   "body": [
@@ -49,7 +49,7 @@
           "_key": "k000dj",
           "_type": "span",
           "marks": [],
-          "text": " from 6 am and after school until 11 pm, Monday to Saturday."
+          "text": " from 6:30 am and after school until 11 pm, Monday to Saturday."
         }
       ],
       "markDefs": [
@@ -383,7 +383,7 @@
   ],
   "gbpName": "After school program",
   "highlights": [
-    "Before school care from 6 am",
+    "Before school care from 6:30 am",
     "After school care until 11 pm, Monday to Saturday",
     "Homework time and help with reading",
     "Afternoon snack through the USDA food program (CACFP)",
@@ -401,7 +401,7 @@
   },
   "intro": "Before and after school care for kids up to 13, with snacks, homework time and play. Open until 11 pm for parents who work late.",
   "keyword": "after school program vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 2,
   "related": [
@@ -438,7 +438,7 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
     "metaDescription": "Before and after school care in Vineland, NJ for kids up to 13. Homework time, snacks and care until 11 pm, Monday to Saturday. CCAP accepted.",

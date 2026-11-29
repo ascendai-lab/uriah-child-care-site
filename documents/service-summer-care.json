@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:02:52Z",
   "_id": "service-summer-care",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-summer-care",
-      "rev": "1tk6J7MImmXVkYKAfaoz4X"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sunshine",
   "ageRange": "School-age children up to 13",
   "body": [
@@ -179,7 +179,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Monday to Saturday, 6 am to 11 pm"
+          "text": "Monday to Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k000rl",
@@ -341,12 +341,12 @@
       "label": "Afternoon"
     }
   ],
-  "excerpt": "Full-day summer care for school-age kids up to 13, Monday to Saturday, 6 am to 11 pm.",
+  "excerpt": "Full-day summer care for school-age kids up to 13, Monday to Saturday, 6:30 am to 11 pm.",
   "faqs": [
     {
       "_key": "k0003v",
       "_type": "faqItem",
-      "answer": "Yes. School-age children up to 13 can come for full days all summer, Monday to Saturday, 6 am to 11 pm.",
+      "answer": "Yes. School-age children up to 13 can come for full days all summer, Monday to Saturday, 6:30 am to 11 pm.",
       "question": "Do you offer summer care?"
     },
     {
@@ -365,7 +365,7 @@
   "gbpName": "Summer care",
   "highlights": [
     "Full days when school is out",
-    "Open Monday to Saturday, 6 am to 11 pm",
+    "Open Monday to Saturday, 6:30 am to 11 pm",
     "Meals and snacks (CACFP)",
     "Reading, games, art and play",
     "Ages up to 13",
@@ -379,9 +379,9 @@
       "_type": "reference"
     }
   },
-  "intro": "Full summer days for school-age kids up to 13, with meals, play and learning. Open Monday to Saturday, 6 am to 11 pm.",
+  "intro": "Full summer days for school-age kids up to 13, with meals, play and learning. Open Monday to Saturday, 6:30 am to 11 pm.",
   "keyword": "summer child care vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 3,
   "related": [
@@ -406,10 +406,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Full days all summer, Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Full days all summer, Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Full-day summer child care in Vineland, NJ for school-age kids up to 13. Open Monday to Saturday, 6 am to 11 pm, meals included. CCAP accepted.",
+    "metaDescription": "Full-day summer child care in Vineland, NJ for school-age kids up to 13. Open Monday to Saturday, 6:30 am to 11 pm, meals included. CCAP accepted.",
     "metaTitle": "Summer Child Care in Vineland, NJ"
   },
   "shortTitle": "Summer care",

@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:00:34Z",
   "_id": "service-play-based-learning",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-play-based-learning",
-      "rev": "1tk6J7MImmXVkYKAfaoz4X"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sage",
   "ageRange": "Ages 2.5 to 5",
   "body": [
@@ -360,7 +360,7 @@
     {
       "_key": "k0000w",
       "_type": "dayStep",
-      "activity": "From 6 am, parents check in with Procare, and children wash hands and settle in with free play.",
+      "activity": "From 6:30 am, parents check in with Procare, and children wash hands and settle in with free play.",
       "label": "Arrival"
     },
     {
@@ -421,7 +421,7 @@
   },
   "intro": "A play-based curriculum built on Experience Early Learning, with weekly themes, daily circle time and hands-on play.",
   "keyword": "play based learning vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 3,
   "related": [

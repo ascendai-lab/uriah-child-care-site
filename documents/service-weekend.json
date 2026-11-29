@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:02:52Z",
   "_id": "service-weekend",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-weekend",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sage",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -43,7 +43,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Saturday, 6 am to 11 pm"
+          "text": "Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k000vz",
@@ -216,12 +216,12 @@
     "_ref": "category-shift-care",
     "_type": "reference"
   },
-  "excerpt": "Open Saturday, 6 am to 11 pm, for parents who work Saturdays.",
+  "excerpt": "Open Saturday, 6:30 am to 11 pm, for parents who work Saturdays.",
   "faqs": [
     {
       "_key": "k00056",
       "_type": "faqItem",
-      "answer": "No. We are open Monday to Saturday, 6 am to 11 pm, and closed on Sunday.",
+      "answer": "No. We are open Monday to Saturday, 6:30 am to 11 pm, and closed on Sunday.",
       "question": "Are you open on Sundays?"
     },
     {
@@ -246,7 +246,7 @@
   "gbpName": "Saturday child care",
   "highlights": [
     "Open Saturday",
-    "6 am to 11 pm",
+    "6:30 am to 11 pm",
     "Same caring staff",
     "Ages 2.5 and up"
   ],
@@ -258,9 +258,9 @@
       "_type": "reference"
     }
   },
-  "intro": "Open Saturdays from 6 am to 11 pm, so parents who work weekends have care they can count on. Closed on Sunday.",
+  "intro": "Open Saturdays from 6:30 am to 11 pm, so parents who work weekends have care they can count on. Closed on Sunday.",
   "keyword": "saturday daycare vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 4,
   "related": [
@@ -285,10 +285,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Saturday, 6 am to 11 pm",
+  "schedule": "Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Saturday child care in Vineland, NJ, open 6 am to 11 pm. Licensed center for ages 2.5 and up. CCAP accepted. Closed Sunday.",
+    "metaDescription": "Saturday child care in Vineland, NJ, open 6:30 am to 11 pm. Licensed center for ages 2.5 and up. CCAP accepted. Closed Sunday.",
     "metaTitle": "Saturday Daycare in Vineland, NJ"
   },
   "shortTitle": "Saturday daycare",

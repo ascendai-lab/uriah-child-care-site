@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:04:38Z",
   "_id": "area-millville",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "area-millville",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "serviceArea",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sage",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -71,7 +71,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Monday to Saturday, 6 am to 11 pm"
+          "text": "Monday to Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k0014h",
@@ -399,7 +399,7 @@
   ],
   "highlights": [
     "About 15 minutes from Millville",
-    "Open Monday to Saturday, 6 am to 11 pm",
+    "Open Monday to Saturday, 6:30 am to 11 pm",
     "Ages 2.5 and up",
     "NJ childcare subsidy (CCAP) accepted"
   ],
@@ -413,7 +413,7 @@
   },
   "intro": "Licensed child care for Millville families, about 15 minutes away. Ms. Paulette cared for Millville children for years before opening in Vineland.",
   "keyword": "daycare millville nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 1,
   "related": [
@@ -450,10 +450,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Child care for Millville, NJ families at our licensed Vineland center, about 15 minutes away. Open Monday to Saturday, 6 am to 11 pm. Ages 2.5+.",
+    "metaDescription": "Child care for Millville, NJ families at our licensed Vineland center, about 15 minutes away. Open Monday to Saturday, 6:30 am to 11 pm. Ages 2.5+.",
     "metaTitle": "Daycare for Millville, NJ Families | Uriah Child Care"
   },
   "shortTitle": "Millville, NJ",

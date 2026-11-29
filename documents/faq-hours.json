@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:56:12Z",
   "_id": "faq-hours",
-  "_rev": "Mj8jZDV099qjkJYi2zIe4c",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "faq-hours",
-      "rev": "OXKzsTJ7Efs4i6zOkPvZnD"
+      "rev": "Mj8jZDV099qjkJYi2zIe4c"
     }
   },
   "_type": "faq",
-  "_updatedAt": "2026-11-05T03:23:06Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "answer": [
     {
       "_key": "k00095",
@@ -19,7 +19,7 @@
           "_key": "k00096",
           "_type": "span",
           "marks": [],
-          "text": "We are open Monday to Saturday, 6 am to 11 pm: early morning, daytime, evening and late evening care. We are closed on Sunday. See "
+          "text": "We are open Monday to Saturday, 6:30 am to 11 pm: early morning, daytime, evening and late evening care. We are closed on Sunday. See "
         },
         {
           "_key": "k00098",

@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:04:38Z",
   "_id": "page-faq",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "page-faq",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "page",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "pageBuilder": [
     {
       "_key": "k00084",
@@ -54,7 +54,7 @@
   ],
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Answers about hours, ages, cost, CCAP, meals, safety and enrolling at Uriah Child Care in Vineland, NJ. Open Monday to Saturday, 6 am to 11 pm.",
+    "metaDescription": "Answers about hours, ages, cost, CCAP, meals, safety and enrolling at Uriah Child Care in Vineland, NJ. Open Monday to Saturday, 6:30 am to 11 pm.",
     "metaTitle": "FAQ | Uriah Child Care in Vineland, NJ"
   },
   "slug": {

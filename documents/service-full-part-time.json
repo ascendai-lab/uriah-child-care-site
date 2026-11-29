@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T13:02:52Z",
   "_id": "service-full-part-time",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "service-full-part-time",
-      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "service",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "coral",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -49,7 +49,7 @@
           "_key": "k000wr",
           "_type": "span",
           "marks": [],
-          "text": " child care, and you choose the days and hours you need between 6 am and 11 pm."
+          "text": " child care, and you choose the days and hours you need between 6:30 am and 11 pm."
         }
       ],
       "markDefs": [],
@@ -269,12 +269,12 @@
     "_ref": "category-shift-care",
     "_type": "reference"
   },
-  "excerpt": "Choose the days and hours you need, between 6 am and 11 pm, Monday to Saturday.",
+  "excerpt": "Choose the days and hours you need, between 6:30 am and 11 pm, Monday to Saturday.",
   "faqs": [
     {
       "_key": "k0005e",
       "_type": "faqItem",
-      "answer": "Yes. Choose the days and hours you need between 6 am and 11 pm, Monday to Saturday, as space allows.",
+      "answer": "Yes. Choose the days and hours you need between 6:30 am and 11 pm, Monday to Saturday, as space allows.",
       "question": "Do you offer part-time care?"
     },
     {
@@ -301,7 +301,7 @@
     "Full-time schedules",
     "Part-time schedules",
     "Pick your days and hours",
-    "Open Monday to Saturday, 6 am to 11 pm"
+    "Open Monday to Saturday, 6:30 am to 11 pm"
   ],
   "image": {
     "_type": "imageWithAlt",
@@ -311,9 +311,9 @@
       "_type": "reference"
     }
   },
-  "intro": "Full-time or part-time care for ages 2.5 and up. Pick the days and hours you need, 6 am to 11 pm, Monday to Saturday.",
+  "intro": "Full-time or part-time care for ages 2.5 and up. Pick the days and hours you need, 6:30 am to 11 pm, Monday to Saturday.",
   "keyword": "part time daycare vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 5,
   "related": [
@@ -340,7 +340,7 @@
   ],
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Full-time and part-time child care in Vineland, NJ for ages 2.5+. Pick your days and hours, 6 am to 11 pm, Monday to Saturday. CCAP accepted.",
+    "metaDescription": "Full-time and part-time child care in Vineland, NJ for ages 2.5+. Pick your days and hours, 6:30 am to 11 pm, Monday to Saturday. CCAP accepted.",
     "metaTitle": "Full & Part-Time Daycare in Vineland, NJ"
   },
   "shortTitle": "Full-time and part-time",

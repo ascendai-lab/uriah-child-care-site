@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:56:12Z",
   "_id": "navigation",
-  "_rev": "nBLIgwEYjSKazCv8rxCULB",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "navigation",
-      "rev": "qHfAR2GXSfO7zaD7XmNX0p"
+      "rev": "nBLIgwEYjSKazCv8rxCULB"
     }
   },
   "_type": "navigation",
-  "_updatedAt": "2026-11-13T02:03:14Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "footerColumns": [
     {
       "_key": "k0000o",
@@ -186,7 +186,7 @@
         },
         {
           "_key": "k00007",
-          "description": "Drop off from 6 am, with breakfast",
+          "description": "Drop off from 6:30 am, with breakfast",
           "icon": "sun",
           "label": "Before school care",
           "link": {
@@ -200,14 +200,14 @@
         }
       ],
       "label": "Programs",
-      "menuNote": "Every program runs Monday to Saturday, from 6 am to 11 pm."
+      "menuNote": "Every program runs Monday to Saturday, from 6:30 am to 11 pm."
     },
     {
       "_key": "k00008",
       "children": [
         {
           "_key": "k00009",
-          "description": "Drop off from 6 am, Monday to Saturday",
+          "description": "Drop off from 6:30 am, Monday to Saturday",
           "icon": "sun",
           "label": "Early morning care",
           "link": {
@@ -249,7 +249,7 @@
         },
         {
           "_key": "k0000c",
-          "description": "Open Saturday, 6 am to 11 pm",
+          "description": "Open Saturday, 6:30 am to 11 pm",
           "icon": "calendar",
           "label": "Saturday daycare",
           "link": {
@@ -404,8 +404,22 @@
         "_type": "imageWithAlt",
         "alt": "Ms. Paulette, owner of Uriah Child Care in Vineland, NJ",
         "asset": {
-          "_ref": "image-7e94a3e1e227a21fbb7c3145cfc35c526f6e7d33-1350x1800-webp",
+          "_ref": "image-2af616d76024f16307dca9594098973a25c57868-949x1186-webp",
           "_type": "reference"
+        },
+        "crop": {
+          "_type": "sanity.imageCrop",
+          "bottom": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "hotspot": {
+          "_type": "sanity.imageHotspot",
+          "height": 0.45,
+          "width": 0.6,
+          "x": 0.5,
+          "y": 0.33
         }
       }
     }

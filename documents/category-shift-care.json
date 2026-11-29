@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:58:28Z",
   "_id": "category-shift-care",
-  "_rev": "o3j7Liw4brTzZp1OeiJaVr",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "category-shift-care",
-      "rev": "1tk6J7MImmXVkYKAfaoz4X"
+      "rev": "o3j7Liw4brTzZp1OeiJaVr"
     }
   },
   "_type": "category",
-  "_updatedAt": "2026-11-12T09:31:13Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "accent": "sage",
   "ageRange": "Ages 2.5 and up",
   "body": [
@@ -43,7 +43,7 @@
           "marks": [
             "strong"
           ],
-          "text": "Monday to Saturday, 6 am to 11 pm"
+          "text": "Monday to Saturday, 6:30 am to 11 pm"
         },
         {
           "_key": "k000dw",
@@ -85,7 +85,7 @@
           "_key": "k000e2",
           "_type": "span",
           "marks": [],
-          "text": " from 6 am."
+          "text": " from 6:30 am."
         }
       ],
       "level": 1,
@@ -187,7 +187,7 @@
           "_key": "k000ee",
           "_type": "span",
           "marks": [],
-          "text": ", 6 am to 11 pm."
+          "text": ", 6:30 am to 11 pm."
         }
       ],
       "level": 1,
@@ -488,7 +488,7 @@
     {
       "_key": "k0001s",
       "_type": "faqItem",
-      "answer": "We are open Monday to Saturday, 6 am to 11 pm.",
+      "answer": "We are open Monday to Saturday, 6:30 am to 11 pm.",
       "question": "What are your hours?"
     },
     {
@@ -506,9 +506,9 @@
   ],
   "gbpName": "Child care agency",
   "highlights": [
-    "Open Monday to Saturday, 6 am to 11 pm",
+    "Open Monday to Saturday, 6:30 am to 11 pm",
     "Evening meal for children staying late",
-    "Saturday care, 6 am to 11 pm",
+    "Saturday care, 6:30 am to 11 pm",
     "Full-time and part-time schedules",
     "Ages 2.5 and up",
     "NJ childcare subsidy (CCAP) accepted"
@@ -522,9 +522,9 @@
       "_type": "reference"
     }
   },
-  "intro": "Licensed child care open Monday to Saturday, 6 am to 11 pm, for ages 2.5 and up. Early mornings, evenings and Saturdays covered.",
+  "intro": "Licensed child care open Monday to Saturday, 6:30 am to 11 pm, for ages 2.5 and up. Early mornings, evenings and Saturdays covered.",
   "keyword": "child care vineland nj",
-  "lastReviewed": "2026-11-04",
+  "lastReviewed": "2026-11-28",
   "needsConfirmation": false,
   "order": 3,
   "related": [
@@ -561,10 +561,10 @@
       "_type": "reference"
     }
   ],
-  "schedule": "Monday to Saturday, 6 am to 11 pm.",
+  "schedule": "Monday to Saturday, 6:30 am to 11 pm.",
   "seo": {
     "_type": "seoFields",
-    "metaDescription": "Licensed child care in Vineland, NJ open Monday to Saturday, 6 am to 11 pm. Early morning to late evening care for ages 2.5 and up. CCAP accepted.",
+    "metaDescription": "Licensed child care in Vineland, NJ open Monday to Saturday, 6:30 am to 11 pm. Early morning to late evening care for ages 2.5 and up. CCAP accepted.",
     "metaTitle": "Child Care in Vineland, NJ, Open Monday to Saturday"
   },
   "shortTitle": "Child care for every shift",

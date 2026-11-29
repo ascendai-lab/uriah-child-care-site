@@ -1,9 +1,15 @@
 {
   "_createdAt": "2026-11-05T03:22:55Z",
   "_id": "post-november-2026",
-  "_rev": "Mj8jZDV099qjkJYi2zIe4c",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
+  "_system": {
+    "base": {
+      "id": "post-november-2026",
+      "rev": "Mj8jZDV099qjkJYi2zIe4c"
+    }
+  },
   "_type": "blogPost",
-  "_updatedAt": "2026-11-05T03:23:06Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "body": [
     {
       "_key": "k0015t",
@@ -55,7 +61,7 @@
           "_key": "k00160",
           "_type": "span",
           "marks": [],
-          "text": " for Thanksgiving. We reopen on Monday, November 30 at 6 am. If you work over the holiday, please plan care for those days early."
+          "text": " for Thanksgiving. We reopen on Monday, November 30 at 6:30 am. If you work over the holiday, please plan care for those days early."
         }
       ],
       "markDefs": [],

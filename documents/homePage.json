@@ -1,15 +1,15 @@
 {
   "_createdAt": "2026-11-04T12:56:12Z",
   "_id": "homePage",
-  "_rev": "qHfAR2GXSfO7zaD7XmK4og",
+  "_rev": "B52D3CpXq3fB4hYRAjLcO1",
   "_system": {
     "base": {
       "id": "homePage",
-      "rev": "1tk6J7MImmXVkYKAfaoz4X"
+      "rev": "qHfAR2GXSfO7zaD7XmK4og"
     }
   },
   "_type": "homePage",
-  "_updatedAt": "2026-11-11T13:55:20Z",
+  "_updatedAt": "2026-11-28T22:52:30Z",
   "pageBuilder": [
     {
       "_key": "k0006v",
@@ -44,7 +44,7 @@
       "layout": "photoFade",
       "showPhone": true,
       "showRating": false,
-      "subheading": "Uriah Child Care is a licensed child care center at 30 W Chestnut Ave, open Monday to Saturday, 6 am to 11 pm. Toddler care, kindergarten readiness, and before and after school care, from early morning to 11 pm for working parents."
+      "subheading": "Uriah Child Care is a licensed child care center at 30 W Chestnut Ave, open Monday to Saturday, 6:30 am to 11 pm. Toddler care, kindergarten readiness, and before and after school care, from early morning to 11 pm for working parents."
     },
     {
       "_key": "k0006w",
@@ -143,7 +143,7 @@
               "_key": "k0009b",
               "_type": "span",
               "marks": [],
-              "text": "Before school from 6 am and after school until 11 pm, school-age kids get a snack, "
+              "text": "Before school from 6:30 am and after school until 11 pm, school-age kids get a snack, "
             },
             {
               "_key": "k0009d",
@@ -232,7 +232,7 @@
               "_key": "k0009j",
               "_type": "span",
               "marks": [],
-              "text": " from 6 am, "
+              "text": " from 6:30 am, "
             },
             {
               "_key": "k0009l",
@@ -334,7 +334,7 @@
           "variant": "secondary"
         }
       ],
-      "eyebrow": "Open Monday to Saturday, 6 am to 11 pm",
+      "eyebrow": "Open Monday to Saturday, 6:30 am to 11 pm",
       "heading": "Child care for every shift in Vineland",
       "image": {
         "_type": "imageWithAlt",
@@ -373,8 +373,22 @@
         "_type": "imageWithAlt",
         "alt": "Ms. Paulette, owner of Uriah Child Care",
         "asset": {
-          "_ref": "image-7e94a3e1e227a21fbb7c3145cfc35c526f6e7d33-1350x1800-webp",
+          "_ref": "image-2af616d76024f16307dca9594098973a25c57868-949x1186-webp",
           "_type": "reference"
+        },
+        "crop": {
+          "_type": "sanity.imageCrop",
+          "bottom": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0
+        },
+        "hotspot": {
+          "_type": "sanity.imageHotspot",
+          "height": 0.45,
+          "width": 0.6,
+          "x": 0.5,
+          "y": 0.33
         }
       },
       "imageShape": "circle",
