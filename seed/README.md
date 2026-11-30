@@ -34,7 +34,7 @@ npm run dev:seed             # terminal 2: the site on :4321, reading from the m
 
 - Ages 2.5 and up only. No infant care anywhere (copy, FAQs, schema).
 - NAP matches the Google Business Profile exactly: Uriah Child Care, 30 W Chestnut Ave, Vineland, NJ 08360, (856) 455-6701.
-- Hours: Monday to Sunday, 6 am to 11 pm. "Third shift" means care until 11 pm. No overnight care is offered, so the
+- Hours: Monday to Saturday, 6:30 am to 11 pm (closed Sunday; opening time moved from 6 am to 6:30 am on 2026-11-28). "Third shift" means care until 11 pm. No overnight care is offered, so the
   late page is `late-evening-child-care-vineland-nj`, not "overnight".
 - No invented ratios, prices, credentials or star ratings. Review stars only show once a rating is entered.
 - Reviews are copied word for word. Skipped: Tameca Burke's (staff/family, against Google policy), two that mention

@@ -63,7 +63,7 @@ const core = (type, id, fields) => ({
 const service = (id, category, fields) => core('service', `service-${id}`, { ...(category ? { category: ref1(category) } : {}), ...fields })
 
 const earlyDay = [
-  step('Arrival', 'From 6 am, parents check in with Procare, and children wash hands and settle in with free play.'),
+  step('Arrival', 'From 6:30 am, parents check in with Procare, and children wash hands and settle in with free play.'),
   step('Breakfast', 'Served from 7:30 to 9 am through the USDA food program (CACFP).'),
   step('Circle time', 'Calendar, weather, letters, numbers and a song to start the day together.'),
   step('Learning centers', 'Play-based activities in language, math, science and art from our Experience Early Learning curriculum.'),
@@ -84,7 +84,7 @@ export const categories = [
     gbpName: 'Day care center',
     keyword: 'early learning child care vineland nj',
     ageRange: 'Ages 2.5 to 5',
-    schedule: 'Monday to Saturday, 6 am to 11 pm. Full-time and part-time.',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm. Full-time and part-time.',
     image: IMG.readingRug(),
     intro:
       'Play-based learning for ages 2½ to 5. Children learn letters, numbers and friendship, and 4 and 5-year-olds get ready for kindergarten.',
@@ -111,7 +111,7 @@ We welcome children from 2½ years old. Our [toddlers](/toddler-care-vineland-nj
 
 ## Care that fits your work schedule
 
-We are open Monday to Saturday, 6 am to 11 pm, so children can come before an early shift, stay through a late one, or come on Saturday. [Full-time and part-time schedules](/full-time-part-time-daycare-vineland-nj/) are available.
+We are open Monday to Saturday, 6:30 am to 11 pm, so children can come before an early shift, stay through a late one, or come on Saturday. [Full-time and part-time schedules](/full-time-part-time-daycare-vineland-nj/) are available.
 
 ## How to enroll
 
@@ -138,13 +138,13 @@ Call us at [(856) 455-6701](tel:8564556701) or [book a tour](/tour/) to see the 
     gbpName: 'After school program',
     keyword: 'after school program vineland nj',
     ageRange: 'School-age children up to 13',
-    schedule: 'Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.playHall(),
     intro:
       'Before and after school care for kids up to 13, with snacks, homework time and play. Open until 11 pm for parents who work late.',
     excerpt: 'Before and after school care for school-age kids up to 13, with homework time, snacks and care until 11 pm.',
     highlights: [
-      'Before school care from 6 am',
+      'Before school care from 6:30 am',
       'After school care until 11 pm, Monday to Saturday',
       'Homework time and help with reading',
       'Afternoon snack through the USDA food program (CACFP)',
@@ -160,7 +160,7 @@ Call us at [(856) 455-6701](tel:8564556701) or [book a tour](/tour/) to see the 
     body: md`
 ## Before and after school care for working parents
 
-School gets out long before most shifts end. Our after school program gives school-age children a safe, familiar place to go, with people who know them. Children up to 13 can come [before school](/before-school-care-vineland-nj/) from 6 am and after school until 11 pm, Monday to Saturday.
+School gets out long before most shifts end. Our after school program gives school-age children a safe, familiar place to go, with people who know them. Children up to 13 can come [before school](/before-school-care-vineland-nj/) from 6:30 am and after school until 11 pm, Monday to Saturday.
 
 ## What kids do after school
 
@@ -201,15 +201,15 @@ Call [(856) 455-6701](tel:8564556701) or [book a tour](/tour/). Tell us your chi
     gbpName: 'Child care agency',
     keyword: 'child care vineland nj',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'Monday to Saturday, 6 am to 11 pm.',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm.',
     image: IMG.outdoorBubbles(),
     intro:
-      'Licensed child care open Monday to Saturday, 6 am to 11 pm, for ages 2.5 and up. Early mornings, evenings and Saturdays covered.',
+      'Licensed child care open Monday to Saturday, 6:30 am to 11 pm, for ages 2.5 and up. Early mornings, evenings and Saturdays covered.',
     excerpt: 'Licensed child care open Monday to Saturday, early morning to 11 pm, for ages 2.5 and up.',
     highlights: [
-      'Open Monday to Saturday, 6 am to 11 pm',
+      'Open Monday to Saturday, 6:30 am to 11 pm',
       'Evening meal for children staying late',
-      'Saturday care, 6 am to 11 pm',
+      'Saturday care, 6:30 am to 11 pm',
       'Full-time and part-time schedules',
       'Ages 2.5 and up',
       'NJ childcare subsidy (CCAP) accepted',
@@ -217,14 +217,14 @@ Call [(856) 455-6701](tel:8564556701) or [book a tour](/tour/). Tell us your chi
     body: md`
 ## Child care that matches your hours
 
-Vineland runs on more than nine-to-five. Parents work at the hospital, in warehouses and food plants, in stores and on farms, and many start before sunrise or finish late at night. Uriah Child Care is open **Monday to Saturday, 6 am to 11 pm**, so your child care can follow your shift instead of the other way around.
+Vineland runs on more than nine-to-five. Parents work at the hospital, in warehouses and food plants, in stores and on farms, and many start before sunrise or finish late at night. Uriah Child Care is open **Monday to Saturday, 6:30 am to 11 pm**, so your child care can follow your shift instead of the other way around.
 
 ## Care from early morning to 11 pm
 
-- [Early morning care](/first-shift-child-care-vineland-nj/) from 6 am.
+- [Early morning care](/first-shift-child-care-vineland-nj/) from 6:30 am.
 - [Evening child care](/evening-child-care-vineland-nj/) after work.
 - [Late evening care until 11 pm](/late-evening-child-care-vineland-nj/).
-- [Saturday daycare](/saturday-daycare-vineland-nj/), 6 am to 11 pm.
+- [Saturday daycare](/saturday-daycare-vineland-nj/), 6:30 am to 11 pm.
 
 Work overnight? Call us at [(856) 455-6701](tel:8564556701) and Ms. Paulette will talk with you about it. If your schedule changes from week to week, see [child care for shift workers](/child-care-for-shift-workers-vineland-nj/).
 
@@ -238,12 +238,12 @@ We are at 30 W Chestnut Ave in Vineland, and many families drive in from [Millvi
 `,
     reviews: refs('review-marcia-antina', 'review-rockay-davis'),
     faqs: [
-      faq('What are your hours?', 'We are open Monday to Saturday, 6 am to 11 pm.'),
+      faq('What are your hours?', 'We are open Monday to Saturday, 6:30 am to 11 pm.'),
       faq('Do you offer overnight care?', 'Our posted hours end at 11 pm. If you work overnight and need care after 11 pm, call us at (856) 455-6701 and Ms. Paulette will talk with you about it.'),
       faq('Can my schedule change from week to week?', 'Often, yes. Many of our parents work rotating shifts. Tell us your schedule and we will work out the days and times that fit, as space allows.'),
     ],
     related: refs('service-first-shift', 'service-evening', 'service-weekend', 'service-shift-workers'),
-    seo: seo('Child Care in Vineland, NJ, Open Monday to Saturday', 'Licensed child care in Vineland, NJ open Monday to Saturday, 6 am to 11 pm. Early morning to late evening care for ages 2.5 and up. CCAP accepted.'),
+    seo: seo('Child Care in Vineland, NJ, Open Monday to Saturday', 'Licensed child care in Vineland, NJ open Monday to Saturday, 6:30 am to 11 pm. Early morning to late evening care for ages 2.5 and up. CCAP accepted.'),
   }),
 ]
 
@@ -259,14 +259,14 @@ const homeServices = [
     gbpName: 'Toddler care',
     keyword: 'toddler daycare vineland nj',
     ageRange: 'From 2½ years',
-    schedule: 'Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.bubbleWand(),
     intro:
       'Care for toddlers from 2½. Your little one builds words, makes friends and learns routines through play, with potty training support.',
     excerpt: 'Warm, play-based care for toddlers from 2½, with potty training support and care Monday to Saturday.',
     highlights: ['Children from 2½ years old', 'Talking, sharing and taking turns', 'Potty training support', 'Daily routine with a picture schedule', 'Meals and snacks (CACFP)', 'Updates through the Procare app'],
     dayPlan: [
-      step('Arrival', 'From 6 am, parents check in with Procare, and your toddler washes hands and warms up with free play.'),
+      step('Arrival', 'From 6:30 am, parents check in with Procare, and your toddler washes hands and warms up with free play.'),
       step('Breakfast', 'Served from 7:30 to 9 am through the USDA food program (CACFP).'),
       step('Circle time', 'A short circle with songs, colors and new words, sized for younger children.'),
       step('Play and potty breaks', 'Hands-on play in small groups, with regular bathroom trips for children who are potty training.'),
@@ -305,7 +305,7 @@ As they grow, toddlers move on to [kindergarten readiness](/kindergarten-readine
       faq('Do toddlers nap?', 'Yes. After lunch there is a quiet rest time. Bring a small blanket or comfort item if your child uses one.'),
     ],
     related: refs('category-preschool', 'service-potty-training', 'service-play-based-learning', 'service-ccap'),
-    seo: seo('Toddler Care in Vineland, NJ | Ages 2.5+ | Uriah Child Care', 'Toddler daycare in Vineland, NJ from 2½ years old. Play-based learning, potty training support, open Monday to Saturday, 6 am to 11 pm. CCAP accepted.'),
+    seo: seo('Toddler Care in Vineland, NJ | Ages 2.5+ | Uriah Child Care', 'Toddler daycare in Vineland, NJ from 2½ years old. Play-based learning, potty training support, open Monday to Saturday, 6:30 am to 11 pm. CCAP accepted.'),
   }),
 
   service('ccap', null, {
@@ -510,7 +510,7 @@ Ms. Paulette has cared for local children since 2005, and our director, Tameca B
 
 ## A full day around your shift
 
-School skills are built into a full child care day. Your child can arrive at 6 am and stay into the evening, or come on Saturday, so you don't have to piece together care around a short school day.
+School skills are built into a full child care day. Your child can arrive at 6:30 am and stay into the evening, or come on Saturday, so you don't have to piece together care around a short school day.
 
 ## Learn more
 
@@ -630,14 +630,14 @@ const afterSchoolServices = [
     gbpName: 'Before school care',
     keyword: 'before school care vineland nj',
     ageRange: 'School-age children up to 13',
-    schedule: 'From 6 am, Monday to Saturday',
+    schedule: 'From 6:30 am, Monday to Saturday',
     image: IMG.morning(),
     intro:
-      'We open at 6 am, so school-age kids have a safe, warm place to start the day. Breakfast is served from 7:30 am.',
-    excerpt: 'Drop off from 6 am. Breakfast and a calm start to the day before school.',
-    highlights: ['Drop-off from 6 am', 'Breakfast through the USDA food program (CACFP)', 'Quiet time and reading', 'Ages up to 13'],
+      'We open at 6:30 am, so school-age kids have a safe, warm place to start the day. Breakfast is served from 7:30 am.',
+    excerpt: 'Drop off from 6:30 am. Breakfast and a calm start to the day before school.',
+    highlights: ['Drop-off from 6:30 am', 'Breakfast through the USDA food program (CACFP)', 'Quiet time and reading', 'Ages up to 13'],
     dayPlan: [
-      step('Arrival', 'From 6 am, check in with Procare. Children wash hands and settle in.'),
+      step('Arrival', 'From 6:30 am, check in with Procare. Children wash hands and settle in.'),
       step('Quiet start', 'Books, puzzles, or reading and homework left over from last night.'),
       step('Breakfast', 'Served from 7:30 to 9 am through the USDA food program (CACFP).'),
       step('Off to school', 'Parents take children to school. School buses can also stop at the center.'),
@@ -645,11 +645,11 @@ const afterSchoolServices = [
     body: md`
 ## A calm start before school
 
-If your shift starts before the school day, bring your child to us from 6 am. They can finish a little reading or homework, have breakfast if they are still here at 7:30, and relax with friends until it's time for school.
+If your shift starts before the school day, bring your child to us from 6:30 am. They can finish a little reading or homework, have breakfast if they are still here at 7:30, and relax with friends until it's time for school.
 
 ## What the morning looks like
 
-Doors open at 6 am. Parents check in with Procare, and children wash their hands and settle in with books, puzzles or quiet play. Breakfast is served from 7:30 to 9 am through the USDA food program (CACFP). A typical breakfast is whole-grain cereal or a muffin with fruit, like peaches or cantaloupe, and milk.
+Doors open at 6:30 am. Parents check in with Procare, and children wash their hands and settle in with books, puzzles or quiet play. Breakfast is served from 7:30 to 9 am through the USDA food program (CACFP). A typical breakfast is whole-grain cereal or a muffin with fruit, like peaches or cantaloupe, and milk.
 
 ## Schools near the center
 
@@ -664,11 +664,11 @@ Parents drop off and pick up at the center, and we do not drive children to or f
 Many families pair before school care with our [after school program](/after-school-program-vineland-nj/). Call [(856) 455-6701](tel:8564556701) or [book a tour](/tour/).
 `,
     faqs: [
-      faq('What time can I drop off before school?', 'We open at 6 am, Monday to Saturday.'),
+      faq('What time can I drop off before school?', 'We open at 6:30 am, Monday to Saturday.'),
       faq('Can the school bus pick my child up here?', 'Yes. School buses can pick up and drop off at our center, so ask your school district about a stop at 30 W Chestnut Ave. We do not drive children to or from school ourselves.'),
     ],
     related: refs('category-after-school', 'service-first-shift', 'service-homework-help', 'service-meals'),
-    seo: seo('Before School Care in Vineland, NJ', 'Before school care in Vineland, NJ from 6 am, with breakfast and a calm start to the day. School-age kids up to 13. CCAP accepted.'),
+    seo: seo('Before School Care in Vineland, NJ', 'Before school care in Vineland, NJ from 6:30 am, with breakfast and a calm start to the day. School-age kids up to 13. CCAP accepted.'),
   }),
 
   service('homework-help', 'category-after-school', {
@@ -727,12 +727,12 @@ See our full [after school program](/after-school-program-vineland-nj/) or [book
     gbpName: 'Summer care',
     keyword: 'summer child care vineland nj',
     ageRange: 'School-age children up to 13',
-    schedule: 'Full days all summer, Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Full days all summer, Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.foamSummer(),
     intro:
-      'Full summer days for school-age kids up to 13, with meals, play and learning. Open Monday to Saturday, 6 am to 11 pm.',
-    excerpt: 'Full-day summer care for school-age kids up to 13, Monday to Saturday, 6 am to 11 pm.',
-    highlights: ['Full days when school is out', 'Open Monday to Saturday, 6 am to 11 pm', 'Meals and snacks (CACFP)', 'Reading, games, art and play', 'Ages up to 13', 'NJ childcare subsidy (CCAP) accepted'],
+      'Full summer days for school-age kids up to 13, with meals, play and learning. Open Monday to Saturday, 6:30 am to 11 pm.',
+    excerpt: 'Full-day summer care for school-age kids up to 13, Monday to Saturday, 6:30 am to 11 pm.',
+    highlights: ['Full days when school is out', 'Open Monday to Saturday, 6:30 am to 11 pm', 'Meals and snacks (CACFP)', 'Reading, games, art and play', 'Ages up to 13', 'NJ childcare subsidy (CCAP) accepted'],
     dayPlan: [
       step('Morning', 'Breakfast, then reading time to keep skills sharp over the summer.'),
       step('Late morning', 'Art, building, games and group activities.'),
@@ -758,19 +758,19 @@ If your child has a summer reading list or packet from school, send it in. Homew
 
 ## Hours that fit your job
 
-We are open **Monday to Saturday, 6 am to 11 pm** all summer, including evenings and Saturdays for parents who work [shifts](/child-care-vineland-nj/).
+We are open **Monday to Saturday, 6:30 am to 11 pm** all summer, including evenings and Saturdays for parents who work [shifts](/child-care-vineland-nj/).
 
 ## Save a spot
 
 Space can fill up before summer, so call [(856) 455-6701](tel:8564556701) or [book a tour](/tour/) early. We accept [NJ childcare subsidy (CCAP)](/ccap-child-care-vineland-nj/) for families who qualify.
 `,
     faqs: [
-      faq('Do you offer summer care?', 'Yes. School-age children up to 13 can come for full days all summer, Monday to Saturday, 6 am to 11 pm.'),
+      faq('Do you offer summer care?', 'Yes. School-age children up to 13 can come for full days all summer, Monday to Saturday, 6:30 am to 11 pm.'),
       faq('Do I need to sign up early for summer?', 'We recommend it. Space can fill up before school lets out, so call us in the spring.'),
       faq('Are meals included in summer care?', 'Yes. Children are served meals and snacks through the USDA food program (CACFP).'),
     ],
     related: refs('category-after-school', 'service-school-closure', 'service-meals', 'category-shift-care'),
-    seo: seo('Summer Child Care in Vineland, NJ', 'Full-day summer child care in Vineland, NJ for school-age kids up to 13. Open Monday to Saturday, 6 am to 11 pm, meals included. CCAP accepted.'),
+    seo: seo('Summer Child Care in Vineland, NJ', 'Full-day summer child care in Vineland, NJ for school-age kids up to 13. Open Monday to Saturday, 6:30 am to 11 pm, meals included. CCAP accepted.'),
   }),
 
   service('school-closure', 'category-after-school', {
@@ -787,9 +787,9 @@ Space can fill up before summer, so call [(856) 455-6701](tel:8564556701) or [bo
     intro:
       'School closed but you still have to work? Full-day care on holidays, breaks, teacher days and snow days for kids up to 13.',
     excerpt: 'Full-day care on school holidays, breaks, teacher days and snow days.',
-    highlights: ['School holidays and breaks', 'Teacher in-service days', 'Snow days', 'Full days, 6 am to 11 pm', 'Meals and snacks (CACFP)', 'Ages up to 13'],
+    highlights: ['School holidays and breaks', 'Teacher in-service days', 'Snow days', 'Full days, 6:30 am to 11 pm', 'Meals and snacks (CACFP)', 'Ages up to 13'],
     dayPlan: [
-      step('Arrival', 'From 6 am. Check in with Procare.'),
+      step('Arrival', 'From 6:30 am. Check in with Procare.'),
       step('Breakfast', 'Served from 7:30 to 9 am through the USDA food program (CACFP).'),
       step('Reading and play', 'Reading and homework time, then art, building and games.'),
       step('Lunch', 'Lunch at 12 noon, with fruit or vegetables and milk.'),
@@ -806,7 +806,7 @@ Children who come to our [after school program](/after-school-program-vineland-n
 
 ## What a closure day looks like
 
-Doors open at 6 am. Breakfast is from 7:30 to 9 am, lunch is at 12 noon and snack is at 3 pm, all through the USDA food program (CACFP). Children who stay late have dinner at 6 pm. Between meals there's reading and homework time, art, building, games and time with friends. Children can stay until 11 pm if you work a late shift.
+Doors open at 6:30 am. Breakfast is from 7:30 to 9 am, lunch is at 12 noon and snack is at 3 pm, all through the USDA food program (CACFP). Children who stay late have dinner at 6 pm. Between meals there's reading and homework time, art, building, games and time with friends. Children can stay until 11 pm if you work a late shift.
 
 ## Brothers and sisters together
 
@@ -823,7 +823,7 @@ We accept [NJ childcare subsidy (CCAP)](/ccap-child-care-vineland-nj/) for famil
       faq('What about snow days?', 'We stay open on public school snow days, though we may open a little late. Call us as early as you can that morning, and we will fit your child in if we have space.'),
     ],
     related: refs('category-after-school', 'service-summer-care', 'service-before-school', 'category-shift-care'),
-    seo: seo('School Closure Day Care in Vineland, NJ', 'Full-day child care in Vineland, NJ on school holidays, breaks and snow days for kids up to 13. Open Monday to Saturday, 6 am to 11 pm. CCAP accepted.'),
+    seo: seo('School Closure Day Care in Vineland, NJ', 'Full-day child care in Vineland, NJ on school holidays, breaks and snow days for kids up to 13. Open Monday to Saturday, 6:30 am to 11 pm. CCAP accepted.'),
   }),
 ]
 
@@ -839,22 +839,22 @@ const shiftServices = [
     gbpName: 'First shift child care',
     keyword: 'early morning daycare vineland nj',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'From 6 am, Monday to Saturday',
+    schedule: 'From 6:30 am, Monday to Saturday',
     image: IMG.entrance(),
     intro:
-      'We open at 6 am, Monday to Saturday, so you can drop off before first shift. Breakfast and a calm start to the day.',
-    excerpt: 'Drop off from 6 am, Monday to Saturday, with breakfast and a calm start to the day.',
-    highlights: ['Open from 6 am', 'Monday to Saturday', 'Breakfast served (CACFP)', 'Ages 2.5 and up'],
+      'We open at 6:30 am, Monday to Saturday, so you can drop off before first shift. Breakfast and a calm start to the day.',
+    excerpt: 'Drop off from 6:30 am, Monday to Saturday, with breakfast and a calm start to the day.',
+    highlights: ['Open from 6:30 am', 'Monday to Saturday', 'Breakfast served (CACFP)', 'Ages 2.5 and up'],
     dayPlan: [
-      step('6 am drop-off', 'Check in with Procare and head to work.'),
+      step('6:30 am drop-off', 'Check in with Procare and head to work.'),
       step('Quiet start', 'Books, puzzles and free play while the center wakes up.'),
       step('Breakfast', 'Served from 7:30 to 9 am through the USDA food program (CACFP).'),
       step('Morning activities', 'Circle time and play-based learning for toddlers and young children. School-age kids leave for school.'),
     ],
     body: md`
-## Drop off from 6 am
+## Drop off from 6:30 am
 
-Many Vineland parents start work at 6 or 7 in the morning. We open at **6 am, Monday to Saturday**, so you can drop off on the way and still get to work on time.
+Many Vineland parents start work early in the morning. We open at **6:30 am, Monday to Saturday**, so you can drop off on the way and still get to work on time.
 
 ## A gentle morning for your child
 
@@ -862,7 +862,7 @@ Early arrivals get breakfast and a quiet start: books, puzzles and free play whi
 
 ## Breakfast is included
 
-You don't have to feed everyone before a 6 am shift. Breakfast is served from 7:30 to 9 am through the USDA Child and Adult Care Food Program (CACFP). On a typical morning that's whole-grain cereal or a muffin, fresh fruit like cantaloupe, peaches or honeydew, and milk. The menu changes every month.
+You don't have to feed everyone before an early shift. Breakfast is served from 7:30 to 9 am through the USDA Child and Adult Care Food Program (CACFP). On a typical morning that's whole-grain cereal or a muffin, fresh fruit like cantaloupe, peaches or honeydew, and milk. The menu changes every month.
 
 ## Who uses early morning care
 
@@ -876,13 +876,13 @@ See all [shift care](/child-care-vineland-nj/), or call [(856) 455-6701](tel:856
 `,
     reviews: refs('review-marcia-antina'),
     faqs: [
-      faq('How early do you open?', 'We open at 6 am, Monday to Saturday.'),
+      faq('How early do you open?', 'We open at 6:30 am, Monday to Saturday.'),
       faq('Is breakfast served for early arrivals?', 'Yes. Breakfast is served from 7:30 to 9 am through the USDA Child and Adult Care Food Program (CACFP).'),
-      faq('Are you open early on Saturday too?', 'Yes. We open at 6 am on Saturday, the same as weekdays. We are closed on Sunday.'),
+      faq('Are you open early on Saturday too?', 'Yes. We open at 6:30 am on Saturday, the same as weekdays. We are closed on Sunday.'),
       faq('How do I check my child in?', 'Parents check children in and out with Procare.'),
     ],
     related: refs('category-shift-care', 'service-before-school', 'service-shift-workers', 'service-full-part-time'),
-    seo: seo('Early Morning Daycare in Vineland, NJ', 'First shift child care in Vineland, NJ. Drop off from 6 am, Monday to Saturday, with breakfast. Ages 2.5 and up. CCAP accepted.'),
+    seo: seo('Early Morning Daycare in Vineland, NJ', 'First shift child care in Vineland, NJ. Drop off from 6:30 am, Monday to Saturday, with breakfast. Ages 2.5 and up. CCAP accepted.'),
   }),
 
   service('evening', 'category-shift-care', {
@@ -1001,16 +1001,16 @@ Call [(856) 455-6701](tel:8564556701) to talk about your hours, or see [evening 
     gbpName: 'Saturday child care',
     keyword: 'saturday daycare vineland nj',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'Saturday, 6 am to 11 pm',
+    schedule: 'Saturday, 6:30 am to 11 pm',
     image: IMG.springTree(),
     intro:
-      'Open Saturdays from 6 am to 11 pm, so parents who work weekends have care they can count on. Closed on Sunday.',
-    excerpt: 'Open Saturday, 6 am to 11 pm, for parents who work Saturdays.',
-    highlights: ['Open Saturday', '6 am to 11 pm', 'Same caring staff', 'Ages 2.5 and up'],
+      'Open Saturdays from 6:30 am to 11 pm, so parents who work weekends have care they can count on. Closed on Sunday.',
+    excerpt: 'Open Saturday, 6:30 am to 11 pm, for parents who work Saturdays.',
+    highlights: ['Open Saturday', '6:30 am to 11 pm', 'Same caring staff', 'Ages 2.5 and up'],
     body: md`
 ## Child care on Saturday
 
-Hospitals, stores, restaurants and plants don't close on Saturday, and neither do we. Uriah Child Care is open **Saturday, 6 am to 11 pm**, the same hours as Monday to Friday. We are closed on Sunday.
+Hospitals, stores, restaurants and plants don't close on Saturday, and neither do we. Uriah Child Care is open **Saturday, 6:30 am to 11 pm**, the same hours as Monday to Friday. We are closed on Sunday.
 
 ## The same routine as the rest of the week
 
@@ -1029,13 +1029,13 @@ Nurses working Saturday shifts, retail and restaurant staff, warehouse and plant
 Some families use us only on Saturdays; others every day we are open. See [full-time and part-time daycare](/full-time-part-time-daycare-vineland-nj/), or call [(856) 455-6701](tel:8564556701).
 `,
     faqs: [
-      faq('Are you open on Sundays?', 'No. We are open Monday to Saturday, 6 am to 11 pm, and closed on Sunday.'),
+      faq('Are you open on Sundays?', 'No. We are open Monday to Saturday, 6:30 am to 11 pm, and closed on Sunday.'),
       faq('Can I use Saturday care only?', 'Yes. Some families use us only on Saturdays and others during the week too. Choose the days you need, as space allows.'),
       faq('Is Saturday care covered by CCAP?', 'We accept NJ childcare subsidy (CCAP) for families who qualify. Ask us and we will help you check what your approval covers.'),
       faq('What ages do you care for on Saturday?', 'The same as every day: children ages 2.5 and up, including school-age children up to 13.'),
     ],
     related: refs('category-shift-care', 'service-shift-workers', 'service-full-part-time', 'service-late-evening'),
-    seo: seo('Saturday Daycare in Vineland, NJ', 'Saturday child care in Vineland, NJ, open 6 am to 11 pm. Licensed center for ages 2.5 and up. CCAP accepted. Closed Sunday.'),
+    seo: seo('Saturday Daycare in Vineland, NJ', 'Saturday child care in Vineland, NJ, open 6:30 am to 11 pm. Licensed center for ages 2.5 and up. CCAP accepted. Closed Sunday.'),
   }),
 
   service('full-part-time', 'category-shift-care', {
@@ -1049,13 +1049,13 @@ Some families use us only on Saturdays; others every day we are open. See [full-
     ageRange: 'Ages 2.5 and up',
     image: IMG.classroom(),
     intro:
-      'Full-time or part-time care for ages 2.5 and up. Pick the days and hours you need, 6 am to 11 pm, Monday to Saturday.',
-    excerpt: 'Choose the days and hours you need, between 6 am and 11 pm, Monday to Saturday.',
-    highlights: ['Full-time schedules', 'Part-time schedules', 'Pick your days and hours', 'Open Monday to Saturday, 6 am to 11 pm'],
+      'Full-time or part-time care for ages 2.5 and up. Pick the days and hours you need, 6:30 am to 11 pm, Monday to Saturday.',
+    excerpt: 'Choose the days and hours you need, between 6:30 am and 11 pm, Monday to Saturday.',
+    highlights: ['Full-time schedules', 'Part-time schedules', 'Pick your days and hours', 'Open Monday to Saturday, 6:30 am to 11 pm'],
     body: md`
 ## Care that fits your week
 
-Every family's week looks different. Some parents need care five or more days, some two or three, and some only on certain shifts. We offer **full-time and part-time** child care, and you choose the days and hours you need between 6 am and 11 pm.
+Every family's week looks different. Some parents need care five or more days, some two or three, and some only on certain shifts. We offer **full-time and part-time** child care, and you choose the days and hours you need between 6:30 am and 11 pm.
 
 ## How scheduling works
 
@@ -1077,13 +1077,13 @@ Full-time or part-time, your child gets the same day: meals and snacks at set ti
 Tuition depends on your child's age and schedule. See [tuition and how to pay](/tuition/) and [CCAP](/ccap-child-care-vineland-nj/).
 `,
     faqs: [
-      faq('Do you offer part-time care?', 'Yes. Choose the days and hours you need between 6 am and 11 pm, Monday to Saturday, as space allows.'),
+      faq('Do you offer part-time care?', 'Yes. Choose the days and hours you need between 6:30 am and 11 pm, Monday to Saturday, as space allows.'),
       faq('How much does full-time or part-time care cost?', "Tuition depends on your child's age, the days and the shift you need. Call us or book a tour and we will give you a clear price for your schedule."),
       faq('Can I change my schedule later?', 'Talk to us when your hours change, and we will do our best to adjust as space allows.'),
       faq('Do you accept CCAP?', 'Yes. We accept NJ childcare subsidy (CCAP) for families who qualify, for full-time and part-time care.'),
     ],
     related: refs('page-tuition', 'service-shift-workers', 'category-shift-care', 'service-ccap'),
-    seo: seo('Full & Part-Time Daycare in Vineland, NJ', 'Full-time and part-time child care in Vineland, NJ for ages 2.5+. Pick your days and hours, 6 am to 11 pm, Monday to Saturday. CCAP accepted.'),
+    seo: seo('Full & Part-Time Daycare in Vineland, NJ', 'Full-time and part-time child care in Vineland, NJ for ages 2.5+. Pick your days and hours, 6:30 am to 11 pm, Monday to Saturday. CCAP accepted.'),
   }),
 
   service('shift-workers', 'category-shift-care', {
@@ -1095,11 +1095,11 @@ Tuition depends on your child's age and schedule. See [tuition and how to pay](/
     gbpName: 'Child care for shift workers',
     keyword: 'child care for shift workers vineland nj',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.lobby(),
     intro:
       'Built for parents who work shifts, from nurses to warehouse and restaurant staff. Open Monday to Saturday, early morning to 11 pm.',
-    excerpt: 'Built for nurses, warehouse, plant, retail and restaurant workers: care 6 am to 11 pm, Monday to Saturday.',
+    excerpt: 'Built for nurses, warehouse, plant, retail and restaurant workers: care 6:30 am to 11 pm, Monday to Saturday.',
     highlights: ['Early morning to 11 pm', 'Open Monday to Saturday', 'Rotating schedules welcome', 'CCAP accepted'],
     body: md`
 ## Made for parents who work shifts
@@ -1108,7 +1108,7 @@ Ms. Paulette has spent years helping parents with hard schedules. As one parent 
 
 ## Every shift, every day
 
-- **Early morning:** [drop off from 6 am](/first-shift-child-care-vineland-nj/)
+- **Early morning:** [drop off from 6:30 am](/first-shift-child-care-vineland-nj/)
 - **Evening:** [evening care](/evening-child-care-vineland-nj/) with dinner
 - **Late evening:** [care until 11 pm](/late-evening-child-care-vineland-nj/)
 - **Saturday:** [Saturday daycare](/saturday-daycare-vineland-nj/), same hours
@@ -1130,12 +1130,12 @@ Brothers and sisters can come together: we care for children from 2½ up to 13, 
     reviews: refs('review-monique-willoughby', 'review-rockay-davis'),
     faqs: [
       faq('My shifts rotate. Can you work with that?', 'Often, yes. Bring your schedule to your tour and we will work out a plan, as space allows.'),
-      faq('What are your hours?', 'We are open Monday to Saturday, 6 am to 11 pm.'),
+      faq('What are your hours?', 'We are open Monday to Saturday, 6:30 am to 11 pm.'),
       faq('I work overnight. Can you help?', 'Our posted hours end at 11 pm. If you need care after 11 pm, call us at (856) 455-6701 and Ms. Paulette will talk with you about your schedule.'),
       faq('Do children get meals during long shifts?', 'Yes. Children are served meals and snacks through the USDA Child and Adult Care Food Program (CACFP), including an evening meal for children staying late.'),
     ],
     related: refs('category-shift-care', 'service-first-shift', 'service-evening', 'service-weekend'),
-    seo: seo('Shift Worker Child Care in Vineland, NJ', 'Child care for nurses, warehouse and plant workers in Vineland, NJ. Open 6 am to 11 pm, Monday to Saturday. Ages 2.5+. CCAP accepted.'),
+    seo: seo('Shift Worker Child Care in Vineland, NJ', 'Child care for nurses, warehouse and plant workers in Vineland, NJ. Open 6:30 am to 11 pm, Monday to Saturday. Ages 2.5+. CCAP accepted.'),
   }),
 ]
 
@@ -1160,12 +1160,12 @@ export const cities = [
     keyword: 'daycare millville nj',
     driveTime: 'About 15 minutes by car',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.buildingRamp(),
     intro:
       'Licensed child care for Millville families, about 15 minutes away. Ms. Paulette cared for Millville children for years before opening in Vineland.',
     excerpt: 'Ms. Paulette has cared for Millville children for years. Our Vineland center is about 15 minutes away.',
-    highlights: ['About 15 minutes from Millville', 'Open Monday to Saturday, 6 am to 11 pm', 'Ages 2.5 and up', 'NJ childcare subsidy (CCAP) accepted'],
+    highlights: ['About 15 minutes from Millville', 'Open Monday to Saturday, 6:30 am to 11 pm', 'Ages 2.5 and up', 'NJ childcare subsidy (CCAP) accepted'],
     body: md`
 ## Ms. Paulette and Millville
 
@@ -1173,7 +1173,7 @@ Before opening our center in Vineland, Ms. Paulette cared for children in Millvi
 
 ## Worth the short drive
 
-Our center at 30 W Chestnut Ave in Vineland is about a 15-minute drive from Millville. Most Millville families drive north on Delsea Drive (Route 47) into Vineland and turn onto W Chestnut Ave. For Millville parents who work in Vineland, it's right on the way. And because we're open **Monday to Saturday, 6 am to 11 pm**, you can find care for [early, evening and Saturday shifts](/child-care-vineland-nj/).
+Our center at 30 W Chestnut Ave in Vineland is about a 15-minute drive from Millville. Most Millville families drive north on Delsea Drive (Route 47) into Vineland and turn onto W Chestnut Ave. For Millville parents who work in Vineland, it's right on the way. And because we're open **Monday to Saturday, 6:30 am to 11 pm**, you can find care for [early, evening and Saturday shifts](/child-care-vineland-nj/).
 
 ## School-age kids from Millville
 
@@ -1194,7 +1194,7 @@ We accept [NJ childcare subsidy (CCAP)](/ccap-child-care-vineland-nj/) for famil
       faq('Can I use CCAP if I live in Millville?', 'Yes. Millville and Vineland are both in Cumberland County, and we accept NJ childcare subsidy (CCAP) for families who qualify.'),
     ],
     related: refs('category-shift-care', 'category-preschool', 'page-about', 'area-bridgeton'),
-    seo: seo('Daycare for Millville, NJ Families | Uriah Child Care', 'Child care for Millville, NJ families at our licensed Vineland center, about 15 minutes away. Open Monday to Saturday, 6 am to 11 pm. Ages 2.5+.'),
+    seo: seo('Daycare for Millville, NJ Families | Uriah Child Care', 'Child care for Millville, NJ families at our licensed Vineland center, about 15 minutes away. Open Monday to Saturday, 6:30 am to 11 pm. Ages 2.5+.'),
   }),
 
   city('bridgeton', 'Bridgeton', {
@@ -1206,12 +1206,12 @@ We accept [NJ childcare subsidy (CCAP)](/ccap-child-care-vineland-nj/) for famil
     keyword: 'daycare bridgeton nj',
     driveTime: 'About 15 to 20 minutes by car',
     ageRange: 'Ages 2.5 and up',
-    schedule: 'Monday to Saturday, 6 am to 11 pm',
+    schedule: 'Monday to Saturday, 6:30 am to 11 pm',
     image: IMG.parkingLot(),
     intro:
-      'Licensed child care for Bridgeton families, a 15 to 20-minute drive away. Open Monday to Saturday, 6 am to 11 pm, for ages 2.5 and up.',
+      'Licensed child care for Bridgeton families, a 15 to 20-minute drive away. Open Monday to Saturday, 6:30 am to 11 pm, for ages 2.5 and up.',
     excerpt: 'Licensed care for Bridgeton families at our Vineland center, 15 to 20 minutes away, open Monday to Saturday.',
-    highlights: ['15 to 20 minutes from Bridgeton', 'Open Monday to Saturday, 6 am to 11 pm', 'Ages 2.5 and up', 'NJ childcare subsidy (CCAP) accepted'],
+    highlights: ['15 to 20 minutes from Bridgeton', 'Open Monday to Saturday, 6:30 am to 11 pm', 'Ages 2.5 and up', 'NJ childcare subsidy (CCAP) accepted'],
     body: md`
 ## Child care for Bridgeton parents
 
@@ -1219,7 +1219,7 @@ Many Bridgeton parents work in Vineland, at the hospital, in warehouses and food
 
 ## Open when you work
 
-We are open **Monday to Saturday, 6 am to 11 pm**, with [early morning to late evening care](/child-care-vineland-nj/) and [Saturday daycare](/saturday-daycare-vineland-nj/).
+We are open **Monday to Saturday, 6:30 am to 11 pm**, with [early morning to late evening care](/child-care-vineland-nj/) and [Saturday daycare](/saturday-daycare-vineland-nj/).
 
 ## School-age kids from Bridgeton
 
@@ -1240,6 +1240,6 @@ We accept [NJ childcare subsidy (CCAP)](/ccap-child-care-vineland-nj/) for famil
       faq('Can I use CCAP if I live in Bridgeton?', 'Yes. Bridgeton and Vineland are both in Cumberland County, and we accept NJ childcare subsidy (CCAP) for families who qualify.'),
     ],
     related: refs('category-shift-care', 'category-after-school', 'service-ccap', 'area-millville'),
-    seo: seo('Daycare for Bridgeton, NJ Families | Uriah Child Care', 'Child care for Bridgeton, NJ families at our licensed Vineland center, 15 to 20 minutes away. Open Monday to Saturday, 6 am to 11 pm. Ages 2.5+.'),
+    seo: seo('Daycare for Bridgeton, NJ Families | Uriah Child Care', 'Child care for Bridgeton, NJ families at our licensed Vineland center, 15 to 20 minutes away. Open Monday to Saturday, 6:30 am to 11 pm. Ages 2.5+.'),
   }),
 ]

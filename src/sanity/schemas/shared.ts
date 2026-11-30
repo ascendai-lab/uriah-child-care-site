@@ -148,7 +148,7 @@ export const corePageFields = (slugPrefix = '') => [
     title: 'Days and times',
     type: 'string',
     group: 'content',
-    description: 'e.g. "Monday to Saturday, 6 am to 11 pm"',
+    description: 'e.g. "Monday to Saturday, 6:30 am to 11 pm"',
   }),
   defineField({
     name: 'body',
