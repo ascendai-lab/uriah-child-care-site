@@ -23,7 +23,7 @@
   "dependencies": {
     "@astrojs/netlify": "^6.6.5",
     "@astrojs/react": "^4.4.2",
-    "@portabletext/react": "^8.0.1",
+    "@portabletext/react": "^8.0.2",
     "@sanity/astro": "^3.6.0",
     "@sanity/client": "^8.14.1",
     "@sanity/icons": "^5.2.3",
@@ -36,16 +36,16 @@
     "react-dom": "^19.2.4",
     "react-is": "^19.2.4",
     "sanity": "^6.21.0",
-    "styled-components": "^6.1.19",
-    "zod": "^3.25.0"
+    "styled-components": "^6.7.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.6",
     "@sanity/vision": "^6.21.0",
-    "@tailwindcss/vite": "^4.1.0",
-    "@types/react": "^19.0.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.1.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
